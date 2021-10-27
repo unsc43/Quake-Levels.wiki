@@ -18,7 +18,8 @@ Floor width -
 Floor length -
 No jumpable cover
 
---- Ideal units
+
+####--- Ideal units---
 Quake units (prototype wad has 16 Quake units per thin grid mark and 6 per heavy grid mark.
 
 Minimum path width - no paths narrower than this
