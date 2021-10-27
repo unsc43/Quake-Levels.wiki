@@ -1,0 +1,6 @@
+# Overview
+Sentinel Overhang is a quake multiplayer map built for 4 player death matches, 2v2's, 4v4's and so on. The map is made with the idea in mind to create a quick and endless flow of combat, which is achieved through its infinity symbol like design, where no matter where you go onto the map it'll connect back to the focus point in the middle. It also having a medieval castle court type design while still encaptivating the mystery side of quake.
+
+## Theme
+The intended theme of Sentinel Overhang is like mentioned to be set in a medieval castles yard/Court. It displays this with the older architecture and designs with background buildings, as well as the materials and on the stylistic side of things a bleaker atmosphere. The map itself also tries to get a margin of mystery (inspired by Halo maps.) How I attempt to accomplish this is with more strange pillars that seem to not fit the normal ascetic of a castle, some spread around an area that seems a bit too dangerous for a yard of a castle, and another in the underbelly of the catacombs below it.
+This allows me to experiment and bring a bit more life into the design rather than just making it fully themed as only a medieval area.
