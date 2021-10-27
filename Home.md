@@ -1,7 +1,7 @@
 # Sentinel-Overhang design process Wiki
 
 
-**Links below/On the right**
+**Links below or On the right**
 
  Video on grey mapping and early design process
  
