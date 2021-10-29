@@ -1,6 +1,6 @@
 **Sentinel-Overhang design process Wiki**
 
-![](https://github.com/unsc43/Quake-Levels/blob/main/Screenshot%20(683).png)
+![](https://github.com/unsc43/Quake-Levels/blob/main/Screenshot%20(702).png)
 
 
 
